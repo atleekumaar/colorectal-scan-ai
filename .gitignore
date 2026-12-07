@@ -1,0 +1,19 @@
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw downloaded datasets (too large for git; splits CSVs are tracked)
+data/Kvasir-SEG/
+data/CVC-ClinicDB/
+data/ETIS-LaribPolypDB/
+data/*.zip
+
+# Trained model weights (>100 MB each; stored locally in checkpoints/)
+checkpoints/*.pth
+checkpoints/**/*.pth
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,278 @@
+{
+    "dataset": "halyusuf/PolypGen2.0 (streaming)",
+    "total_streamed": 400,
+    "positive_frames": 366,
+    "negative_frames": 34,
+    "models": {
+        "unet": {
+            "overall_positive_box_iou": 0.48066965593928,
+            "overall_detection_rate": 0.7513661202185792,
+            "overall_in_box_precision": 0.7090273352493318,
+            "per_center": {
+                "C1": {
+                    "n": 66,
+                    "mean_box_iou": 0.46266508024914504,
+                    "detection_rate": 0.7575757575757576,
+                    "in_box_precision": 0.723385329303458
+                },
+                "C2": {
+                    "n": 73,
+                    "mean_box_iou": 0.43062716663614214,
+                    "detection_rate": 0.6986301369863014,
+                    "in_box_precision": 0.6798304623181093
+                },
+                "C3": {
+                    "n": 123,
+                    "mean_box_iou": 0.6099861034763506,
+                    "detection_rate": 0.8943089430894309,
+                    "in_box_precision": 0.8324300194578601
+                },
+                "C4": {
+                    "n": 47,
+                    "mean_box_iou": 0.31037849427421693,
+                    "detection_rate": 0.5957446808510638,
+                    "in_box_precision": 0.5310520018621098
+                },
+                "C5": {
+                    "n": 42,
+                    "mean_box_iou": 0.3801376267520063,
+                    "detection_rate": 0.5952380952380952,
+                    "in_box_precision": 0.574846202281452
+                },
+                "C6": {
+                    "n": 15,
+                    "mean_box_iou": 0.5581036887220615,
+                    "detection_rate": 0.7333333333333333,
+                    "in_box_precision": 0.7094048160898847
+                }
+            },
+            "negative_false_alarm_rate": 0.47058823529411764,
+            "negative_mean_fp_area_fraction": 0.025063009823069853
+        },
+        "resunetplusplus": {
+            "overall_positive_box_iou": 0.4280654589178587,
+            "overall_detection_rate": 0.6912568306010929,
+            "overall_in_box_precision": 0.6511570462320555,
+            "per_center": {
+                "C1": {
+                    "n": 66,
+                    "mean_box_iou": 0.4415441544889035,
+                    "detection_rate": 0.7878787878787878,
+                    "in_box_precision": 0.7223618665138003
+                },
+                "C2": {
+                    "n": 73,
+                    "mean_box_iou": 0.40396842638826214,
+                    "detection_rate": 0.684931506849315,
+                    "in_box_precision": 0.6353810347184773
+                },
+                "C3": {
+                    "n": 123,
+                    "mean_box_iou": 0.5268177699326482,
+                    "detection_rate": 0.8130081300813008,
+                    "in_box_precision": 0.7635171525771682
+                },
+                "C4": {
+                    "n": 47,
+                    "mean_box_iou": 0.24507834982214088,
+                    "detection_rate": 0.3617021276595745,
+                    "in_box_precision": 0.3737274254924884
+                },
+                "C5": {
+                    "n": 42,
+                    "mean_box_iou": 0.3462386012354362,
+                    "detection_rate": 0.5952380952380952,
+                    "in_box_precision": 0.5689982837942725
+                },
+                "C6": {
+                    "n": 15,
+                    "mean_box_iou": 0.47873728307205565,
+                    "detection_rate": 0.6,
+                    "in_box_precision": 0.5926035674716398
+                }
+            },
+            "negative_false_alarm_rate": 0.5882352941176471,
+            "negative_mean_fp_area_fraction": 0.07580790800206802
+        },
+        "segformer": {
+            "overall_positive_box_iou": 0.6585370278687978,
+            "overall_detection_rate": 0.8907103825136612,
+            "overall_in_box_precision": 0.8529251014286268,
+            "per_center": {
+                "C1": {
+                    "n": 66,
+                    "mean_box_iou": 0.6961064108165324,
+                    "detection_rate": 0.9545454545454546,
+                    "in_box_precision": 0.9134509319713988
+                },
+                "C2": {
+                    "n": 73,
+                    "mean_box_iou": 0.7096273736352122,
+                    "detection_rate": 0.9041095890410958,
+                    "in_box_precision": 0.8672718674139177
+                },
+                "C3": {
+                    "n": 123,
+                    "mean_box_iou": 0.7229178580141642,
+                    "detection_rate": 0.9512195121951219,
+                    "in_box_precision": 0.9091652439844177
+                },
+                "C4": {
+                    "n": 47,
+                    "mean_box_iou": 0.4460578678583649,
+                    "detection_rate": 0.6808510638297872,
+                    "in_box_precision": 0.6655364186864834
+                },
+                "C5": {
+                    "n": 42,
+                    "mean_box_iou": 0.538583441893732,
+                    "detection_rate": 0.8095238095238095,
+                    "in_box_precision": 0.7658479340614632
+                },
+                "C6": {
+                    "n": 15,
+                    "mean_box_iou": 0.7183073284064181,
+                    "detection_rate": 0.9333333333333333,
+                    "in_box_precision": 0.8865886248413057
+                }
+            },
+            "negative_false_alarm_rate": 0.8529411764705882,
+            "negative_mean_fp_area_fraction": 0.11277322208180147
+        },
+        "segformer_b2": {
+            "overall_positive_box_iou": 0.7250635231191559,
+            "overall_detection_rate": 0.9234972677595629,
+            "overall_in_box_precision": 0.8898667957504128,
+            "per_center": {
+                "C1": {
+                    "n": 66,
+                    "mean_box_iou": 0.7149504903786077,
+                    "detection_rate": 0.9393939393939394,
+                    "in_box_precision": 0.9024825763659333
+                },
+                "C2": {
+                    "n": 73,
+                    "mean_box_iou": 0.7647924368741098,
+                    "detection_rate": 0.9315068493150684,
+                    "in_box_precision": 0.9035367870220843
+                },
+                "C3": {
+                    "n": 123,
+                    "mean_box_iou": 0.7895908646527058,
+                    "detection_rate": 0.975609756097561,
+                    "in_box_precision": 0.9499847414158302
+                },
+                "C4": {
+                    "n": 47,
+                    "mean_box_iou": 0.6291103735407079,
+                    "detection_rate": 0.851063829787234,
+                    "in_box_precision": 0.7942014939110112
+                },
+                "C5": {
+                    "n": 42,
+                    "mean_box_iou": 0.5652288483990797,
+                    "detection_rate": 0.8095238095238095,
+                    "in_box_precision": 0.7714744314468963
+                },
+                "C6": {
+                    "n": 15,
+                    "mean_box_iou": 0.7952795775570348,
+                    "detection_rate": 0.9333333333333333,
+                    "in_box_precision": 0.9061128148768682
+                }
+            },
+            "negative_false_alarm_rate": 0.7647058823529411,
+            "negative_mean_fp_area_fraction": 0.15944447236902573
+        },
+        "segformer_b2_edge": {
+            "overall_positive_box_iou": 0.711052286022665,
+            "overall_detection_rate": 0.8961748633879781,
+            "overall_in_box_precision": 0.8617575409050031,
+            "per_center": {
+                "C1": {
+                    "n": 66,
+                    "mean_box_iou": 0.7455625659588254,
+                    "detection_rate": 0.9393939393939394,
+                    "in_box_precision": 0.8949881101496251
+                },
+                "C2": {
+                    "n": 73,
+                    "mean_box_iou": 0.7573343644397875,
+                    "detection_rate": 0.8767123287671232,
+                    "in_box_precision": 0.8708770711395454
+                },
+                "C3": {
+                    "n": 123,
+                    "mean_box_iou": 0.7821114897248633,
+                    "detection_rate": 0.967479674796748,
+                    "in_box_precision": 0.9357540405444306
+                },
+                "C4": {
+                    "n": 47,
+                    "mean_box_iou": 0.5295381885888263,
+                    "detection_rate": 0.7021276595744681,
+                    "in_box_precision": 0.6708371210766899
+                },
+                "C5": {
+                    "n": 42,
+                    "mean_box_iou": 0.5604924761474958,
+                    "detection_rate": 0.8571428571428571,
+                    "in_box_precision": 0.7870766300855911
+                },
+                "C6": {
+                    "n": 15,
+                    "mean_box_iou": 0.7415937752587056,
+                    "detection_rate": 0.9333333333333333,
+                    "in_box_precision": 0.8717138911336579
+                }
+            },
+            "negative_false_alarm_rate": 0.8823529411764706,
+            "negative_mean_fp_area_fraction": 0.24076573988970587
+        },
+        "hsnet": {
+            "overall_positive_box_iou": 0.7166365189304283,
+            "overall_detection_rate": 0.907103825136612,
+            "overall_in_box_precision": 0.8777669876293721,
+            "per_center": {
+                "C1": {
+                    "n": 66,
+                    "mean_box_iou": 0.7536510524833,
+                    "detection_rate": 0.9545454545454546,
+                    "in_box_precision": 0.9120945172735386
+                },
+                "C2": {
+                    "n": 73,
+                    "mean_box_iou": 0.7692336878580333,
+                    "detection_rate": 0.9178082191780822,
+                    "in_box_precision": 0.8930566853783404
+                },
+                "C3": {
+                    "n": 123,
+                    "mean_box_iou": 0.7953214669368266,
+                    "detection_rate": 0.983739837398374,
+                    "in_box_precision": 0.9529158695355564
+                },
+                "C4": {
+                    "n": 47,
+                    "mean_box_iou": 0.5209399263790971,
+                    "detection_rate": 0.7021276595744681,
+                    "in_box_precision": 0.6954526728228115
+                },
+                "C5": {
+                    "n": 42,
+                    "mean_box_iou": 0.5669452393300628,
+                    "detection_rate": 0.8333333333333334,
+                    "in_box_precision": 0.8052809622946275
+                },
+                "C6": {
+                    "n": 15,
+                    "mean_box_iou": 0.6849013484061786,
+                    "detection_rate": 0.8666666666666667,
+                    "in_box_precision": 0.8103075538505237
+                }
+            },
+            "negative_false_alarm_rate": 0.9117647058823529,
+            "negative_mean_fp_area_fraction": 0.13443845861098347
+        }
+    }
+}

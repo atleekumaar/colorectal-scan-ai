@@ -1,0 +1,8 @@
+[
+    {
+        "model": "segformer_b2_edge",
+        "best_val_dice": 0.9107646910767806,
+        "best_epoch": 18,
+        "checkpoint": "checkpoints/protocol_a\\best_segformer_b2_edge.pth"
+    }
+]

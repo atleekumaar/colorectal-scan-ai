@@ -1,0 +1,8 @@
+[
+    {
+        "model": "hsnet",
+        "best_val_dice": 0.8903468388777512,
+        "best_epoch": 15,
+        "checkpoint": "checkpoints\\best_hsnet.pth"
+    }
+]

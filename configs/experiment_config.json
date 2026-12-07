@@ -1,0 +1,15 @@
+{
+    "project": "Colorectal Scan AI",
+    "random_seed": 42,
+    "dataset": "Kvasir-SEG",
+    "image_size": [256, 256],
+    "train_ratio": 0.80,
+    "validation_ratio": 0.10,
+    "test_ratio": 0.10,
+    "batch_size": 8,
+    "learning_rate": 0.0001,
+    "epochs": 20,
+    "loss": "BCEWithLogitsLoss + Dice Loss",
+    "prediction_threshold": 0.5
+}
+

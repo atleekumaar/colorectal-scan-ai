@@ -1,0 +1,9 @@
+{
+    "protocol": "Protocol A (PraNet / HSNet Standard)",
+    "seed": 42,
+    "train_samples": 1305,
+    "val_samples": 145,
+    "total_train_pool": 1450,
+    "test_kvasir": 100,
+    "test_cvc_clinicdb": 62
+}

@@ -1,0 +1,196 @@
+{
+    "n_test_images": 100,
+    "descriptive_statistics": [
+        {
+            "model": "unet",
+            "dice_mean": 0.7968963270043125,
+            "dice_sd": 0.23273642885465767,
+            "dice_median": 0.8935703337192535,
+            "iou_mean": 0.7098699476351132,
+            "iou_sd": 0.25313704353952715,
+            "sensitivity_mean": 0.8067649261438642,
+            "sensitivity_sd": 0.25383407560927096
+        },
+        {
+            "model": "resunetplusplus",
+            "dice_mean": 0.7447788077359756,
+            "dice_sd": 0.26641514551757856,
+            "dice_median": 0.8472842276096344,
+            "iou_mean": 0.6504935317102091,
+            "iou_sd": 0.27761967811731814,
+            "sensitivity_mean": 0.7829375604246788,
+            "sensitivity_sd": 0.2886607076956499
+        },
+        {
+            "model": "segformer",
+            "dice_mean": 0.8770791429382655,
+            "dice_sd": 0.16251689648122727,
+            "dice_median": 0.9326372742652893,
+            "iou_mean": 0.8079056815904471,
+            "iou_sd": 0.19082519119608277,
+            "sensitivity_mean": 0.8813482716780993,
+            "sensitivity_sd": 0.18824818203955657
+        }
+    ],
+    "paired_wilcoxon_holm": {
+        "segformer_vs_unet_dice": {
+            "metric": "dice",
+            "mean_segformer": 0.8770791429382655,
+            "mean_baseline": 0.7968963270043125,
+            "mean_difference": 0.08018281593395288,
+            "median_difference": 0.018585264682769775,
+            "win_count": 68,
+            "total_images": 100,
+            "wilcoxon_statistic": 3736.0,
+            "p_value": 5.381317208939135e-06,
+            "effect_size_r": 0.4401255410143324,
+            "statistically_significant_0_05": true,
+            "holm_adjusted_significant": true,
+            "holm_threshold_alpha": 0.025
+        },
+        "segformer_vs_unet_iou": {
+            "metric": "iou",
+            "mean_segformer": 0.8079056815904471,
+            "mean_baseline": 0.7098699476351132,
+            "mean_difference": 0.09803573395533378,
+            "median_difference": 0.03313601016998291,
+            "win_count": 68,
+            "total_images": 100,
+            "wilcoxon_statistic": 3750.0,
+            "p_value": 4.291126744012115e-06,
+            "effect_size_r": 0.44501194670349464,
+            "statistically_significant_0_05": true,
+            "holm_adjusted_significant": true,
+            "holm_threshold_alpha": 0.016666666666666666
+        },
+        "segformer_vs_resunet_dice": {
+            "metric": "dice",
+            "mean_segformer": 0.8770791429382655,
+            "mean_baseline": 0.7447788077359756,
+            "mean_difference": 0.1323003352022898,
+            "median_difference": 0.04490068554878235,
+            "win_count": 78,
+            "total_images": 100,
+            "wilcoxon_statistic": 4222.0,
+            "p_value": 2.6921546936144704e-09,
+            "effect_size_r": 0.5834837257880839,
+            "statistically_significant_0_05": true,
+            "holm_adjusted_significant": true,
+            "holm_threshold_alpha": 0.0125
+        },
+        "segformer_vs_resunet_iou": {
+            "metric": "iou",
+            "mean_segformer": 0.8079056815904471,
+            "mean_baseline": 0.6504935317102091,
+            "mean_difference": 0.1574121498802379,
+            "median_difference": 0.0652085393667221,
+            "win_count": 78,
+            "total_images": 100,
+            "wilcoxon_statistic": 4251.0,
+            "p_value": 1.4732744960211601e-09,
+            "effect_size_r": 0.5934548679354829,
+            "statistically_significant_0_05": true,
+            "holm_adjusted_significant": true,
+            "holm_threshold_alpha": 0.01
+        },
+        "segformer_vs_resunet_sensitivity": {
+            "metric": "sensitivity",
+            "mean_segformer": 0.8813482716780993,
+            "mean_baseline": 0.7829375604246788,
+            "mean_difference": 0.09841071125342048,
+            "median_difference": 0.011704683303833008,
+            "win_count": 58,
+            "total_images": 100,
+            "wilcoxon_statistic": 3291.0,
+            "p_value": 0.0021992177989752747,
+            "effect_size_r": 0.28480764589035606,
+            "statistically_significant_0_05": true,
+            "holm_adjusted_significant": true,
+            "holm_threshold_alpha": 0.05
+        }
+    },
+    "dice_by_size": {
+        "unet_dice": {
+            "Large": 0.7810129387812181,
+            "Medium": 0.8529135205551827,
+            "Small": 0.7579429277155891
+        },
+        "resunetplusplus_dice": {
+            "Large": 0.7606411807139832,
+            "Medium": 0.8195885230194438,
+            "Small": 0.6567735455998375
+        },
+        "segformer_dice": {
+            "Large": 0.8438138013536279,
+            "Medium": 0.9277505630796606,
+            "Small": 0.8601850078684713
+        }
+    },
+    "dice_by_circularity": {
+        "unet_dice": {
+            "High": 0.8650394474918192,
+            "Low": 0.667672441331426,
+            "Medium": 0.8618929675131133
+        },
+        "resunetplusplus_dice": {
+            "High": 0.7779058668544072,
+            "Low": 0.6349748224313359,
+            "Medium": 0.8247831274162639
+        },
+        "segformer_dice": {
+            "High": 0.9304973754015836,
+            "Low": 0.7913609708355025,
+            "Medium": 0.9119766029444608
+        }
+    },
+    "image_quality_correlations_segformer": {
+        "contrast_vs_segformer_dice": {
+            "descriptor": "contrast",
+            "metric": "segformer_dice",
+            "spearman_rho": -0.15446744674467444,
+            "raw_p_value": 0.12491173418471109,
+            "holm_significant": false,
+            "holm_threshold_alpha": 0.01
+        },
+        "contrast_vs_segformer_sensitivity": {
+            "descriptor": "contrast",
+            "metric": "segformer_sensitivity",
+            "spearman_rho": -0.15163516351635165,
+            "raw_p_value": 0.132064517681132,
+            "holm_significant": false,
+            "holm_threshold_alpha": 0.0125
+        },
+        "sharpness_vs_segformer_dice": {
+            "descriptor": "sharpness",
+            "metric": "segformer_dice",
+            "spearman_rho": -0.10484248424842482,
+            "raw_p_value": 0.29921989820700934,
+            "holm_significant": false,
+            "holm_threshold_alpha": 0.025
+        },
+        "sharpness_vs_segformer_sensitivity": {
+            "descriptor": "sharpness",
+            "metric": "segformer_sensitivity",
+            "spearman_rho": -0.05204920492049204,
+            "raw_p_value": 0.6070443629558746,
+            "holm_significant": false,
+            "holm_threshold_alpha": 0.05
+        },
+        "specular_highlights_vs_segformer_dice": {
+            "descriptor": "specular_highlights",
+            "metric": "segformer_dice",
+            "spearman_rho": -0.23120728249679462,
+            "raw_p_value": 0.020642598352710907,
+            "holm_significant": false,
+            "holm_threshold_alpha": 0.008333333333333333
+        },
+        "specular_highlights_vs_segformer_sensitivity": {
+            "descriptor": "specular_highlights",
+            "metric": "segformer_sensitivity",
+            "spearman_rho": -0.12098627640021731,
+            "raw_p_value": 0.23050378815371314,
+            "holm_significant": false,
+            "holm_threshold_alpha": 0.016666666666666666
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "model": "unet",
+    "dice": 0.7827,
+    "iou": 0.6856,
+    "sensitivity": 0.841,
+    "specificity": 0.985,
+    "precision": 0.89
+}
