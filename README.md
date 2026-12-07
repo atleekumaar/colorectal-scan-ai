@@ -1,9 +1,5 @@
 # PolypScope-AI: Multi-Centre & Trustworthy Colorectal Polyp Segmentation
 
-> **Authors**: Aishwarya J, Bethanney Janney  
-> **Technical Implementation**: Atul Shukla  
-> **Repository**: [`colorectal-scan-ai`](https://github.com/atleekumaar/colorectal-scan-ai)
-
 A modular, reproducible PyTorch research suite for **colorectal polyp semantic segmentation**, **architecture scaling**, **cross-centre out-of-distribution (OOD) validation**, and **trustworthy medical AI evaluation** (calibration, predictive uncertainty, explainability, and controlled robustness).
 
 ---
